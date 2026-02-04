@@ -1,4 +1,4 @@
-
+<!DOCTYPE html>
 <html>
 <head>
   <title>Be My Valentine</title>
@@ -11,6 +11,7 @@
       text-align: center;
       padding: 40px 10px;
       overflow: hidden;
+      margin: 0;
     }
 
     h1 {
@@ -83,8 +84,8 @@
 </audio>
 
 <script>
-  const yourName = "Ishant";      // 👈 change this
-  const crushName = "Smita";  // 👈 change this
+  const yourName = "Ishant";
+  const crushName = "Smita";
 
   document.getElementById("crush").innerText = crushName;
 
@@ -143,9 +144,10 @@
     document.body.innerHTML = `
       <h1 style="color:#ff0066;font-size:40px;">${crushName} said YES!! 💖😍</h1>
       <p style="font-size:26px;">${yourName} & ${crushName} forever 💕</p>
+      <p style="font-size:22px;">Best Valentine ever 💘</p>
+      <div style="font-size:22px;">💕 💕 💕 💕 💕 💕 💕 💕 💕</div>
       <img class="gif" src="https://media.tenor.com/7VvZ4wZ5q6YAAAAC/dudu-bubu-hug.gif">
       <img class="gif" src="https://media.tenor.com/YGm8fM5QpQkAAAAC/dudu-bubu-kiss.gif">
-      <p style="font-size:20px;">Best Valentine ever 💘</p>
     `;
   };
 </script>
